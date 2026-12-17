@@ -1,0 +1,25 @@
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+.venv/
+.venv*/
+venv/
+venv*/
+__pycache__/
+*.py[cod]
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+
+# Local editor settings
+.vscode/
+
+# Uploaded artifacts and generated local data
+backend/storage/artifacts/
+backend/storage/indexes/
+backend/storage/reports/
+backend/storage/metadata/artifacts.json
